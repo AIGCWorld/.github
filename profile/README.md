@@ -1,33 +1,40 @@
+<div align="center">
+
 # AIGCWorld
 
-> **左手传统编程硬功夫，右手 AIGC 新玩法。**  
-> 微信公众号 **「AIGCWorld」** 背后的开源工程与 AI 实战阵地 — 面向普通大众与技术者，分享 AIGC 普及内容，并把真正用得上的 AI 工具与基础设施开源出来。
+**用 AI 筑梦未来世界 · 将创意映照现实**  
+*Building the future world with AI. Bringing creativity into reality.*
 
-🌐 个人网站与教程：[aigcwei.cn](https://aigcwei.cn) · 📱 微信公众号：**AIGCWorld** · 𝕏 [@theAIGCWorld](https://x.com/theAIGCWorld) · 👤 发起人：[@Helioswei](https://github.com/Helioswei)
+</div>
+
+https://github.com/user-attachments/assets/fcad3ae2-f48d-4e62-8a0d-9e5d96dbb133
+
+**AIGCWorld** 是由 [@Helioswei](https://github.com/Helioswei) 发起的个人 AI 创客工作室，将底层系统与图形工程积累（C++、图形显示、多媒体、Android 与系统工具）与大模型 / AI Agent 结合，把脑海中的创意打磨成真实可交互的应用、开源工具与 3D 数字体验。
+
+我们为这些作品建了一座浏览器直达的 3D 创客园区 —— [**aigcworld.net**](https://aigcworld.net)：你可以创建专属 3D 小人，在展馆里体验各项目实机演示、翻阅体系化工程教程与笔记、浏览 AI 发展编年史与前沿雷达，或通过友链传送门拜访其他创作者的世界。
 
 ---
 
-## 开源项目矩阵
+## 开源项目
 
-| 项目 | 定位 | 技术栈 / 形态 |
+| 项目 | 简介 | 技术栈 / 形态 |
 | --- | --- | --- |
-| [**fastkeel**](https://github.com/AIGCWorld/fastkeel) | `pip install` 即用的 FastAPI 后端底座（认证 / 社交 / 支付 / 定时任务 / LLM 集成） | Python · FastAPI |
-| [**bookfetch**](https://github.com/AIGCWorld/bookfetch) | 多源电子书检索与下载（中文古籍 / 网文 / 公版外文），输出干净 `txt` / `epub` | Python CLI · macOS App |
-| [**zhaoxi（朝夕）**](https://github.com/AIGCWorld/zhaoxi) | 本地优先、隐私优先的极简待办 App（多视图 + 语音输入 + 月报导出） | Flutter · Android · macOS |
-| [**harness-voice**](https://github.com/AIGCWorld/harness-voice) | macOS 唤醒词语音前端，支持可插拔 LLM 后端与逐句听写 | Python · macOS |
-| [**xrayctl**](https://github.com/AIGCWorld/xrayctl) | 一个二进制管一台 VPS：部署 Xray REALITY、凭证管理、体检与流量账本 | Rust CLI |
+| [**zhaoxi（朝夕）**](https://github.com/AIGCWorld/zhaoxi) | 给自己和家人用的极简待办 App，无账号、任务数据留在本机，支持多视图与本地导出 | Flutter · SQLite · Android / macOS |
+| [**bookfetch**](https://github.com/AIGCWorld/bookfetch) | 多源智能找书与下载工具：自动路由中文古籍、网文与公版外文源，输出 `txt` / `epub`，支持 AI Agent JSON 与原生桌面阅读 | Python CLI · PyPI · macOS App |
+| [**harness-voice**](https://github.com/AIGCWorld/harness-voice) | macOS 唤醒词语音前端：语音转文字后对接可插拔 LLM 后端对话朗读，或逐句听写落盘 | Python · macOS · MIT |
+| [**fastkeel**](https://github.com/AIGCWorld/fastkeel) | `pip install` 即用的 FastAPI 后端底座，内置认证、社交、支付、定时任务与 LLM 集成骨架 | Python · FastAPI |
+| [**xrayctl**](https://github.com/AIGCWorld/xrayctl) | 轻量单二进制 VPS 运维与诊断 CLI：SSH 直连管理部署、巡检体检与一键回滚 | Rust · 单二进制 CLI |
+
+**园区内更多展品与内容**（可在 [aigcworld.net](https://aigcworld.net) 逛展体验）：
+- 🧭 [**HowToLiveBetter-Kit**](https://github.com/Helioswei/HowToLiveBetter-Kit)：将 700+ 条循证生活指南接入 AI 助手的 MCP 套件与场景剧本站点
+- 🦊 **小九 · Xiaojiu**：研发中的 3D VRM 桌面语音伴侣（唤醒词、实时换装与动作联动）
+- 🖼️ **老照片修复**：面向非技术家人的离线老照片修复、上色与放大桌面工具
+- 📖 **工程教程与笔记**：Kotlin Android、图形学、C++ 底层与嵌入式等体系化技术沉淀
 
 ---
 
-## 内容与实战方向
+## 关注公众号
 
-- **把想法做成真实可用的工具**：坚持「自己先用得上」，关注本地优先、数据隐私与可复现工程实践。
-- **公众号 × 开源联动**：在公众号 **AIGCWorld** 持续更新 AI 工具评测、AI 绘图 / 视频工作流、Agent 实战复盘（已累计发布 60+ 篇），对应的源码与教程沉淀在 GitHub 与 [aigcwei.cn](https://aigcwei.cn)。
+<img src="./wechat-qr.jpg" width="160" alt="微信公众号 AIGCWorld" />
 
----
-
-## 📮 关注公众号
-
-<img src="./wechat-qr.jpg" width="172" alt="公众号 AIGCWorld" />
-
-扫码关注 **AIGCWorld** —— AIGC 应用、AI 绘图与视频、工具实践的科普与实战记录。
+扫码或微信搜索 **AIGCWorld**，获取作品更新、开源进展与工程笔记。
